@@ -1,0 +1,6 @@
+SELECT games.title, games.release_year, games.rating, genres.name, publishers.name FROM games
+JOIN genres
+ON games.genre_id = genres.id
+JOIN publishers
+ON games.publisher_id = publishers.id
+ORDER BY release_year DESC
